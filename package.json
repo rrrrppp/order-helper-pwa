@@ -1,0 +1,12 @@
+{
+  "name": "order-helper-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "订单助手 · iPhone Safari 离线 PWA",
+  "scripts": {
+    "test:pwa": "node scripts/validate-pwa.mjs",
+    "serve:pwa": "python3 -m http.server 8000 --directory www"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
